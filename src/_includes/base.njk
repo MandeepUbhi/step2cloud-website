@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
+<meta name="description" content="{{ description or site.description }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:title" content="{{ title or site.name }}">
+<meta property="og:description" content="{{ description or site.description }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }} Blog" href="{{ site.url }}/feed.xml">
+<link rel="stylesheet" href="/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<a class="logo" href="/">Step<b>2</b>Cloud</a>
+<nav aria-label="Main">
+<a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
+<a href="/services/"{% if page.url == "/services/" %} aria-current="page"{% endif %}>Services</a>
+<a href="/blog/"{% if page.url and "/blog/" in page.url %} aria-current="page"{% endif %}>Blog</a>
+<a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
+<a href="/contact/"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>Contact</a>
+</nav>
+</div></header>
+<main id="main">{{ content | safe }}</main>
+<footer><div class="wrap">
+<p>{{ site.email }} &middot; {{ site.phone }} &middot; {{ site.city }}</p>
+<p>&copy; {% year %} Step2Cloud. Product names are trademarks of their respective owners.</p>
+</div></footer>
+</body>
+</html>

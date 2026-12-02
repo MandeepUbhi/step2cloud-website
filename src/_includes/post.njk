@@ -1,0 +1,11 @@
+---
+layout: base.njk
+---
+<div class="wrap">
+<article>
+<p class="meta"><a href="/blog/category/{{ category | slugify }}/">{{ category }}</a> &middot; <time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate }}</time></p>
+<h1>{{ title }}</h1>
+{{ content | safe }}
+<p><a href="/blog/">&larr; Back to all posts</a></p>
+</article>
+</div>
