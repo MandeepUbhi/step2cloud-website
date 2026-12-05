@@ -13,8 +13,9 @@ fast, accessible, and simple to deploy on Cloudflare Pages.
   Step2Cloud or anyone there as CPAs.
 - **No admin panel / CMS.** Articles are Markdown files edited by hand (or by
   Claude, with approval) — never add a web-based editor or admin UI.
-- **No blog form, no contact form.** The Contact page shows email and phone
-  only, per the user's explicit choice. Don't add a form unless asked.
+- **No blog form, no contact form.** The Contact page shows email and
+  location only (no phone number — the user doesn't want one listed), per
+  the user's explicit choice. Don't add a form or a phone number unless asked.
 - **No paid services without asking.** Cloudflare Pages free plan, GitHub
   free plan. Flag it before introducing anything with a cost.
 - **Ask before:** pushing to GitHub, deploying, or changing any DNS/nameserver
@@ -85,7 +86,8 @@ npx @11ty/eleventy                        # one-off production build → _site/
 
 ## Placeholders still in the site
 
-`src/_data/site.js` (email, phone, city) and `src/about.njk` (company story)
-currently hold placeholder/TODO text. Replace them with the user's real
-details before any deploy or DNS change — these must never go live as
-placeholders.
+`src/_data/site.js` has real email, city, and founder name. `src/about.njk`
+still has a TODO for the founder's background/experience and any
+certifications actually held — get that from the user before any deploy or
+DNS change; it must never go live as a placeholder. There is intentionally
+no phone number anywhere on the site.
