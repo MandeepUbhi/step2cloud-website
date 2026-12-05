@@ -89,7 +89,7 @@ npx @11ty/eleventy                        # one-off production build → _site/
 ## Placeholders still in the site
 
 `src/_data/site.js` has real email, city, and founder name. `src/about.njk`
-still has a TODO for the founder's background/experience and any
-certifications actually held — get that from the user before any deploy or
-DNS change; it must never go live as a placeholder. There is intentionally
-no phone number anywhere on the site.
+no longer carries a TODO — the user chose to drop the
+background/experience/certifications paragraph rather than provide it. If
+they later want it added, write it from what they give you; never invent
+it. There is intentionally no phone number anywhere on the site.
