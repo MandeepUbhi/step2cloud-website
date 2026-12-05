@@ -13,11 +13,13 @@ fast, accessible, and simple to deploy on Cloudflare Pages.
   Step2Cloud or anyone there as CPAs.
 - **No admin panel / CMS.** Articles are Markdown files edited by hand (or by
   Claude, with approval) — never add a web-based editor or admin UI.
-- **No blog form, no contact form.** The Contact page shows email and
-  location only (no phone number — the user doesn't want one listed), per
-  the user's explicit choice. Don't add a form or a phone number unless asked.
+- **No blog form.** The Contact page has a form (name/email/service/message)
+  that submits via FormSubmit.co to `site.email` — no backend, no admin
+  panel. Still no phone number anywhere (the user doesn't want one listed).
+  Don't add another third-party form/email service without asking.
 - **No paid services without asking.** Cloudflare Pages free plan, GitHub
-  free plan. Flag it before introducing anything with a cost.
+  free plan, FormSubmit.co free plan. Flag it before introducing anything
+  with a cost.
 - **Ask before:** pushing to GitHub, deploying, or changing any DNS/nameserver
   record. Always check existing DNS records (especially MX, SPF, DKIM — the
   user's email) before proposing any change, and show the before/after.

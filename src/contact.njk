@@ -8,4 +8,26 @@ permalink: /contact/
 <h1>Contact</h1>
 <p>Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
 Location: {{ site.city }}</p>
+
+<form action="https://formsubmit.co/{{ site.email }}" method="POST">
+<input type="hidden" name="_subject" value="New consultation request — Step2Cloud website">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="{{ site.url }}/contact/thanks/">
+<input type="text" name="_honey" style="display:none" aria-hidden="true" tabindex="-1" autocomplete="off">
+
+<label for="name">Name<input id="name" name="name" required></label>
+<label for="email">Email<input id="email" name="email" type="email" required></label>
+<label for="service">Service<select id="service" name="service">
+<option>Amazon Web Services</option>
+<option>Microsoft Azure</option>
+<option>Google Cloud</option>
+<option>Salesforce</option>
+<option>QuickBooks</option>
+<option>Xero</option>
+<option>Automated QuickBooks Bookkeeping</option>
+<option>Not sure yet</option>
+</select></label>
+<label for="message">How can we help?<textarea id="message" name="message" rows="4" required></textarea></label>
+<button class="btn" type="submit">Send request</button>
+</form>
 </div>
